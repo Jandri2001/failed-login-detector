@@ -1,5 +1,7 @@
 # Failed login detector
 
+[![Tests](https://github.com/Jandri2001/failed-login-detector/actions/workflows/tests.yml/badge.svg)](https://github.com/Jandri2001/failed-login-detector/actions/workflows/tests.yml)
+
 A small Python program that reads a login log and warns when one address fails too many times in a short time. That pattern can be a brute-force attack: someone trying many passwords until one works.
 
 It is a learning project. It only reads a text file with invented data, and it doesn't connect to anything.
@@ -43,7 +45,7 @@ python detector.py
 python -m unittest
 ```
 
-The tests cover slow failures, midnight, several addresses and broken lines.
+The tests cover slow failures, midnight, several addresses and broken lines. GitHub runs them by itself on every change.
 
 ## What it doesn't do yet
 
